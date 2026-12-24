@@ -1,6 +1,10 @@
 import argparse
 import sys
 
+from utils.logger import get_logger
+
+logger = get_logger()
+
 from rich.console import Console
 
 from models.project import Project
